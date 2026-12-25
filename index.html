@@ -104,7 +104,8 @@ Grown-ups: the family waitlist is in bio.
 <tr><td>4–7</td><td>Лучший ролик заливаем ещё раз с 2 новыми первыми фразами. Посев в 5 родительских сообществах (Reddit r/Autism_Parenting, группы в Facebook) как история, без ссылки в первом сообщении</td><td>Заявки в форме по utm_content</td></tr>
 <tr><td>8–14</td><td>Новые ролики того же формата: «что слышит ребёнок» в других сценах (магазин, ванная, день рождения). Видео от Юры: «я делаю это для племянника»</td><td>Заявки на 1000 просмотров. Ниже 1, меняем первую фразу. Выше 5, масштабируем</td></tr>
 </table>
-<p class="sub" style="margin-top:14px">Метка в профиле: <span class="utm">emozu.kids/crowdfunding/?utm_source=tiktok&amp;utm_medium=bio&amp;utm_campaign=film08&amp;utm_content=c1#waitlist</span>. Меняем utm_source на instagram или youtube и utm_content на ролик дня. Форма дописывает метку к каждой заявке</p>
+<p class="sub" style="margin-top:14px"><b>Старт и владелец: ждут Юру</b> (кто постит и с какого дня). Метка в профиле: <span class="utm" id="u1">emozu.kids/crowdfunding/?utm_source=tiktok&amp;utm_medium=bio&amp;utm_campaign=film08&amp;utm_content=c1#waitlist</span>. Меняем utm_source на instagram или youtube и utm_content на ролик дня. Форма дописывает метку к каждой заявке</p>
+<button class="copy" data-c="u1" data-l="Скопировать ссылку">Скопировать ссылку</button>
 </section>
 
 <section>
@@ -122,9 +123,9 @@ Grown-ups: the family waitlist is in bio.
 </main>
 <script>
 document.querySelectorAll('button.copy').forEach(b=>b.addEventListener('click',async()=>{
-  const t=document.getElementById(b.dataset.c).innerText;
+  let t=document.getElementById(b.dataset.c).innerText;if(b.dataset.c==='u1')t='https://'+t;
   try{await navigator.clipboard.writeText(t);b.textContent='Скопировано'}catch{b.textContent='Выдели текст и скопируй вручную'}
-  setTimeout(()=>b.textContent='Скопировать подпись',2200)}));
+  setTimeout(()=>b.textContent=b.dataset.l||'Скопировать подпись',2200)}));
 </script>
 </body>
 </html>
