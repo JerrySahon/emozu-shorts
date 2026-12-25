@@ -26,7 +26,7 @@ section{background:var(--card);border:1px solid var(--line);border-radius:22px;p
 button.copy{font:inherit;font-size:14px;font-weight:650;border:1px solid var(--line);background:#fff;border-radius:10px;padding:8px 12px;cursor:pointer}
 button.copy:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
 .dl{font-size:14px;color:var(--coral);font-weight:650}
-svg{width:100%;height:auto;display:block}
+.fun{display:grid;gap:8px;justify-items:center}.fun div{border-radius:14px;padding:14px 16px;display:flex;flex-wrap:wrap;gap:4px 12px;justify-content:space-between;font-weight:650;font-size:16px;min-width:250px}
 table{width:100%;border-collapse:collapse;font-size:15px}
 td,th{text-align:left;padding:10px 8px;border-top:1px solid var(--line);vertical-align:top}
 th{font-weight:650;color:var(--ink2);border-top:0}
@@ -86,23 +86,13 @@ Grown-ups: the family waitlist is in bio.
 
 <section>
 <h2>2 · Воронка</h2>
-<p class="sub">Цифры справа — цель на 14 дней, это гипотеза, а не замер</p>
-<svg viewBox="0 0 1000 300" role="img" aria-label="Воронка: ролики, переход по ссылке в профиле, вейтлист, $10 поддержка">
-  <g font-family="Onest,system-ui" font-weight="650">
-    <rect x="0" y="10" width="1000" height="56" rx="14" fill="#0a1c3f"/>
-    <text x="24" y="46" fill="#fff3dc" font-size="22">Ролик в TikTok · Reels · Shorts</text>
-    <text x="976" y="46" fill="#fff3dc" font-size="22" text-anchor="end">20 000 просмотров</text>
-    <rect x="90" y="82" width="820" height="56" rx="14" fill="#1c4a97"/>
-    <text x="114" y="118" fill="#fff" font-size="22">Ссылка в профиле → emozu.kids</text>
-    <text x="886" y="118" fill="#fff" font-size="22" text-anchor="end">400 переходов · 2%</text>
-    <rect x="200" y="154" width="600" height="56" rx="14" fill="#c94e36"/>
-    <text x="224" y="190" fill="#fff" font-size="22">Вейтлист, бесплатно</text>
-    <text x="776" y="190" fill="#fff" font-size="22" text-anchor="end">100 родителей · 25%</text>
-    <rect x="310" y="226" width="380" height="56" rx="14" fill="#efd9b6"/>
-    <text x="334" y="262" fill="#2a1f18" font-size="22">Поддержка от $10</text>
-    <text x="666" y="262" fill="#2a1f18" font-size="22" text-anchor="end">10 · 10%</text>
-  </g>
-</svg>
+<p class="sub">Цифры справа: цель на 14 дней. Это гипотеза, а не замер</p>
+<div class="fun">
+  <div style="width:100%;background:#0a1c3f;color:#fff3dc"><span>Ролик в TikTok · Reels · Shorts</span><b>20 000 просмотров</b></div>
+  <div style="width:86%;background:#1c4a97;color:#fff"><span>Ссылка в профиле → emozu.kids</span><b>400 · 2%</b></div>
+  <div style="width:72%;background:#c94e36;color:#fff"><span>Вейтлист, бесплатно</span><b>100 · 25%</b></div>
+  <div style="width:58%;background:#efd9b6;color:#2a1f18"><span>Поддержка от $10</span><b>10 · 10%</b></div>
+</div>
 <p class="sub" style="margin-top:16px">Почему без платной рекламы на старте: у похожей кампании детского браслета в этой категории ~$23 000 рекламы принесли ~$22 000 сборов, а больше всего бейкеров дали СМИ и родительские сообщества. Сначала органика и сообщества, реклама только на тот ролик, который уже собрал заявки</p>
 </section>
 
